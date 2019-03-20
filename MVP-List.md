@@ -16,9 +16,10 @@
   * direct messaging represents a further step in the 'from general to specific' trajectory of feature implementation
   * dms will be private chatrooms of two users
 4. Teams of multi-person DM 2 days
-  * these will function as a private channel with an admin
-
-5? Message Searching
-  * 
-6? Notifications
-  * 
+  * teams will be setup by an admin
+  * they will be invite only and direct to a different extension / subdomain? eg slaq.com/appacademy || appacademy.slaq.com
+5? Message Searching 1/2 day
+  * this will be a front end feature that will filter the display of messages in the current window based on the contents of the search bar
+  
+6? Notifications 1 day
+  * users will be notified upon receipt of new messages in dms, channels, team
