@@ -1,7 +1,7 @@
 # MVP List
-0. Push to Heroku
+0. Push to Heroku .5 days
 
-0a. Production README
+0a. Production README .5 days
 
 0b. Account Creation, Login/Logout, Guest/Demo Login
   1.5 days
