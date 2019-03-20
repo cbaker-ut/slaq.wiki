@@ -18,8 +18,8 @@
 4. Teams of multi-person DM 2 days
   * teams will be setup by an admin
   * they will be invite only and direct to a different extension / subdomain? eg slaq.com/appacademy || appacademy.slaq.com
-5? Message Searching 1/2 day
+5. Message Searching 1/2 day
   * this will be a front end feature that will filter the display of messages in the current window based on the contents of the search bar
   
-6? Notifications 1 day
+6. Notifications 1 day
   * users will be notified upon receipt of new messages in dms, channels, team
