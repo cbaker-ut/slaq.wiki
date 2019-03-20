@@ -15,9 +15,11 @@
 3. Direct Message 2 days
   * direct messaging represents a further step in the 'from general to specific' trajectory of feature implementation
   * dms will be private chatrooms of two users
-4. Teams of multi-person DM 2 days
+  * multiperson dms will be added time-permitting
+4. Teams OR multi-person DM 2 days
   * teams will be setup by an admin
   * they will be invite only and direct to a different extension / subdomain? eg slaq.com/appacademy || appacademy.slaq.com
+  * teams will replace the typical landing screen; each team will be a new iteration of the landing screen complete with channels and dms, the only difference being that they are invite only
 5. Message Searching 1/2 day
   * this will be a front end feature that will filter the display of messages in the current window based on the contents of the search bar
   
