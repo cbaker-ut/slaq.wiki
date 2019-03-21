@@ -26,16 +26,10 @@
 |id| integer| primary key, null: false|
 |name| string| null: false|
 |workspace_id| integer| null: false, foreign_key|
+|private|boolean|default: false|
 
 * every channel will belong to a workspace
-
-### DMS Table
-|col_name| data_type| details|
-|--------|----------|--------|
-|id| integer| primary key, null: false|
-|workspace_id| integer| null: false|
-
-* every dm will belong to a workspace
+* private channels will represent dms
 
 ### Workspaces Table
 |col_name| data_type| details|
@@ -54,14 +48,6 @@
 |message_id| integer| null: false, foreign_key|
 
 * this will map messages to channels
-### DM Messages (Joins Table)
-|col_name| data_type| details|
-|--------|----------|--------|
-|id| integer| primary key, null: false|
-|dm_id| integer| null: false, foreign_key|
-|message_id| integer| null: false, foreign_key|
-
-* this will map messages to dms - this begs the question of whether or not it will be preferable to make dms a kind of channel with a private boolean column. will revisit.
 
 ### Channel Users (Joins Table)
 |col_name| data_type| details|
@@ -74,16 +60,6 @@
 * users mapped to channels, not 100% necessary as all workspace users have access to all public channels 
 but perhaps useful for *So-and-so McGraw joined the chat* kinds of message notifications
 
-
-###  DM Users (Joins Table)
-|col_name| data_type| details|
-|--------|----------|--------|
-|id| integer| primary key, null: false|
-|user_id| integer| null: false, foreign_key|
-|dm_id |integer |null: false, foreign_key|
-|index [:dm_id, :user_id], unique: true|
-
-* maps which users are present in which dm channel
 
 ### Workspace Users (Joins Table)
 |col_name| data_type| details|
