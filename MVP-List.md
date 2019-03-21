@@ -11,7 +11,7 @@
   * any logged in user will be able to participate in the chat and view messages
 2. Channels 2 days
   * channels represent the first step in slicing the initial monolithic chatroom into smaller pieces
-  * channels will public chatrooms with specific names
+  * channels will be public chatrooms with specific names
 3. Direct Message 2 days
   * direct messaging represents a further step in the 'from general to specific' trajectory of feature implementation
   * dms will be private chatrooms of two users
