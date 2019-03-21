@@ -1,8 +1,10 @@
 ### Users Table
-* email, string, null: false
-* password_digest, string, null: false
-* session_token, string, null: false
-* timestamps
+|col_name| data_type| details|
+|--------|----------|--------|
+| email, |string,   |null: false|
+|password_digest| string| null: false|
+|session_token| string| null: false|
+|timestamps|
 
 ### Messages Table
 * content, string, null: false
