@@ -2,6 +2,7 @@
 |col_name| data_type| details|
 |--------|----------|--------|
 |id| integer| primary key, null: false|
+|name|string|null: false|
 | email |string   |null: false|
 |password_digest| string| null: false|
 |session_token| string| null: false|
