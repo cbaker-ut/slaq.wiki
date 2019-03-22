@@ -18,10 +18,11 @@
 |id| integer| primary key, null: false|
 |content| string| null: false|
 |user_id| integer| null: false, foreign_key|
+|parent_message_id|integer|null: false, foreign_key|
 
 * all messages will be kept in the same table
 * they will be pulled from the db when workspaces/channels/dms are loaded via .includes active record method
-
+* parent_message_id will be a foreign key pointing to other messages as part of implementing threads
 ### Channels Table
 |col_name| data_type| details|
 |--------|----------|--------|
