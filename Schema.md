@@ -5,6 +5,7 @@
 | email |string   |null: false|
 |password_digest| string| null: false|
 |session_token| string| null: false|
+|avatar_url|string|null:false|
 |timestamps|
 |*activated|boolean|tbd|
 * basic user auth
