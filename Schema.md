@@ -19,10 +19,12 @@
 |content| string| null: false|
 |user_id| integer| null: false, foreign_key|
 |parent_message_id|integer|null: false, foreign_key|
+|channel_id|integer|null: false, foreign_key|
 
 * all messages will be kept in the same table
 * they will be pulled from the db when workspaces/channels/dms are loaded via .includes active record method
 * parent_message_id will be a foreign key pointing to other messages as part of implementing threads
+* channel_id points to the channel in which the message was broadcast
 ### Channels Table
 |col_name| data_type| details|
 |--------|----------|--------|
@@ -43,14 +45,6 @@
 
 * every workspace will have a name and belong to an admin
 
-### Channel Messages (Joins Table)
-|col_name| data_type| details|
-|--------|----------|--------|
-|id| integer| primary key, null: false|
-|channel_id| integer| null: false, foreign_key|
-|message_id| integer| null: false, foreign_key|
-
-* this will map messages to channels
 
 ### Channel Users (Joins Table)
 |col_name| data_type| details|
