@@ -6,3 +6,4 @@ Welcome to the slaq wiki!
 * [Schema](https://github.com/connorryanbaker/slaq/wiki/Schema)
 * [Sample State](https://github.com/connorryanbaker/slaq/wiki/Sample-State)
 * [Backend Routes](https://github.com/connorryanbaker/slaq/wiki/Backend-Routes)
+* [Frontend Routes](https://github.com/connorryanbaker/slaq/wiki/Frontend-Routes)
