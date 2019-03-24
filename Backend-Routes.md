@@ -28,4 +28,5 @@
 * POST 'api/workspaces/:workspace_id/channels' => ChannelsController#create - create a new channel
 
 ### DMs
+* GET 'api/workspaces/:workspace_id/dms/:id => DMsController#show - get one dm
 * POST 'api/workspaces/:workspace_id/dms' => DMsController#create - create a new dm
