@@ -58,11 +58,11 @@
 |--------|----------|--------|
 |id| integer| primary key, null: false|
 |user_id| integer| null: false, foreign_key|
-|channel_id |integer |null: false, foreign_key|
+|channelable_id |integer |null: false, foreign_key|
+|channelable_type|string|null: false|
 |index [:channel_id, :user_id], unique: true|
 
-* users mapped to channels, not 100% necessary as all workspace users have access to all public channels 
-but perhaps useful for *So-and-so McGraw joined the chat* kinds of message notifications
+* users mapped to channels/dms through polymorphic association, the idea being channels and dms will have_many users through channel_users
 
 
 ### Workspace Users (Joins Table)
