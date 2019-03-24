@@ -7,7 +7,7 @@
 * '/' - Splash
 * '/signup' - SessionForm
 * '/login' - SessionForm
-*'/workspace/:workspace_id/messages/:channel_id
+* '/workspace/:workspace_id/messages/:channel_id
   * Workspace
     * NavBar
     * SideBar
