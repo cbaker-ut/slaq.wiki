@@ -19,22 +19,29 @@
 |content| string| null: false|
 |user_id| integer| null: false, foreign_key|
 |parent_message_id|integer|null: false, foreign_key|
-|channel_id|integer|null: false, foreign_key|
+|messageable_id|integer|null: false, foreign_key|
+|messageable_type|string|null: false|
 
 * all messages will be kept in the same table
 * they will be pulled from the db when workspaces/channels/dms are loaded via .includes active record method
 * parent_message_id will be a foreign key pointing to other messages as part of implementing threads
-* channel_id points to the channel in which the message was broadcast
+* messages will belong_to channels or dms - the messageable_id will be the foreign_key and the messageable_type will be the appropriate class name
 ### Channels Table
 |col_name| data_type| details|
 |--------|----------|--------|
 |id| integer| primary key, null: false|
 |name| string| null: false|
 |workspace_id| integer| null: false, foreign_key|
-|private|boolean|default: false|
+
 
 * every channel will belong to a workspace
-* private channels will represent dms
+
+### DMs Table
+|col_name|data_type| details|
+|--------|----------|--------|
+|id| integer| primary key, null: false|
+|name| string| null: false|
+|workspace_id| integer| null: false, foreign_key|
 
 ### Workspaces Table
 |col_name| data_type| details|
