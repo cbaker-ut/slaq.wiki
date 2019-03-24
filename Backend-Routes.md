@@ -4,24 +4,28 @@
 ## API Endpoints
 
 ### Users
-* POST '/users' => UsersController#create
-* PATCH '/users/:id' => UsersController#update
+* GET 'api/users/:id' => UsersController#show
+* POST 'api/users' => UsersController#create
+* PATCH 'api/users/:id' => UsersController#update
+* DELETE 'api/users/:id' => UsersController#destroy
 
 ### Session
-* POST '/session' => SessionController#create
-* DELETE '/session' => SessionController#destroy
+* POST 'api/session' => SessionController#create
+* DELETE 'api/session' => SessionController#destroy
 
 ### Messages
-* POST '/messages' => MessagesController#create
-* PATCH '/messages/:id' => MessagesController#update
-* DELETE '/messages/:id' => MessagesController#destroy
+* GET 'api/messages/:id' => MessagesController#show
+* POST 'api/channels/:channel_id/messages' => MessagesController#create
+* PATCH 'api/channels/:channel_id/messages/:id' => MessagesController#update
+* DELETE 'api/messages/:id' => MessagesController#destroy
 
 ### Workspaces
-* GET '/workspaces/:id' => WorkplacesController#show - this will .includes() Workplace.messages, Workplace.users, current_user.channels / workplace.channels
-* POST '/workplaces' => WorkplacesController#create
+* GET 'api/workspaces/:id' => WorkspacesController#show - this will .includes() Workplace.messages, Workplace.users, current_user.channels / workplace.channels
+* POST 'api/workspaces' => WorkspacesController#create - create new workplace
 
 ### Channels
-* POST '/channels' => ChannelsController#create
+* GET 'api/workspaces/:workspace_id/channels/:id
+* POST 'api/workspaces/:workspace_id/channels' => ChannelsController#create - create a new channel
 
 ### DMs
-* POST '/dms' => DMsController#create
+* POST 'api/workspaces/:workspace_id/dms' => DMsController#create - create a new dm
