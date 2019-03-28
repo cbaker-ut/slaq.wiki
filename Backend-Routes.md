@@ -4,7 +4,6 @@
 ## API Endpoints
 
 ### Users
-* GET 'api/users/:id' => UsersController#show
 * POST 'api/users' => UsersController#create
 * PATCH 'api/users/:id' => UsersController#update
 * DELETE 'api/users/:id' => UsersController#destroy
@@ -14,9 +13,8 @@
 * DELETE 'api/session' => SessionController#destroy
 
 ### Messages
-* GET 'api/messages/:id' => MessagesController#show
-* POST 'api/channels/:channel_id/messages' => MessagesController#create
-* PATCH 'api/channels/:channel_id/messages/:id' => MessagesController#update
+* POST 'api/messages' => MessagesController#create
+* PATCH 'api/messages/:id' => MessagesController#update
 * DELETE 'api/messages/:id' => MessagesController#destroy
 
 * the idea behind nesting #create/update is that messages have a foreign_key to the channel/dm in which they were created, nesting the route will facilitate easier access to this data
@@ -28,6 +26,7 @@
 ### Channels
 * GET 'api/workspaces/:workspace_id/channels/:id
 * POST 'api/workspaces/:workspace_id/channels' => ChannelsController#create - create a new channel, nested because of the workspace_id foreign_key in channels
+* DELETE '/api/channels/:id'
 
 ### DMs
 * GET 'api/workspaces/:workspace_id/dms/:id => DMsController#show - get one dm
